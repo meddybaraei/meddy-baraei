@@ -223,3 +223,13 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 - Reused the 11 finished Facebook Reels for Nov 14-25 (winter prep, which device first, EV panel check, guest lock codes, meet the founder, camera privacy, Vienna ecobee, Black Friday advice, agent closing gift, Thanksgiving travel, thank you) as YouTube Shorts (4:30 PM) and TikToks (6:00 PM). 22 new posts. New problem-first titles; no phone number in YouTube text; EV one flagged AI-generated (AI b-roll).
 - YouTube and TikTok now post daily Nov 13-25 (was 2 posts in that window). Facebook/LinkedIn unchanged (max 1-2 a day).
 - Media pinned to commit 4adab5e.
+
+## Weekly review Nov 16-22 (run Nov 23)
+- Followers: NovaProHome YouTube 6 -> 8, Facebook 11, TikTok 7 -> 6, LinkedIn 9 -> 12. Run It With AI 2 (flat).
+- YouTube Shorts top: "Why an Electrical Engineer Installs Your Doorbell" 557 views (best ever), "20-Second Reset" 174, Vienna thermostat 80. Most others 40-60.
+- TikTok top: EV panel check 102, guest lock codes 81, camera privacy 73. Founder video only 5 on TikTok.
+- Facebook Reels fell to 5-30 views each (older pre-made reels with long captions). Hook-first new videos did 120-230 in earlier weeks.
+- Leads: 1 Ring installer referral (doorbell), replied. No sales questions in comments.
+- Changes: Smart Home Fixes #4 (Nov 21-22) and #5 guest Wi-Fi (YouTube/TikTok Nov 24 7 PM, Facebook Nov 25 6:30 PM) scheduled, AI-labeled. YouTube + TikTok filled Nov 27 (Black Friday buyers) and Nov 28 (Small Business Saturday). Run It With AI lesson 5 Nov 21, Shorts Nov 22 and 24.
+- Next: more founder-style Shorts; ask Meddy for a 15-second phone clip on camera.
+- Amazon Professional Services provider applications: still "temporarily closed" (checked Nov 23).
