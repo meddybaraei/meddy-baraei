@@ -1,0 +1,56 @@
+{
+ "title": "Prompt of the Day #6",
+ "voice": "Charon",
+ "style": "",
+ "segments": [
+  {
+   "kicker": "Prompt of the Day #6",
+   "title": "Monday morning, 6 staff emails to write?",
+   "bullets": [
+    "Schedule changes",
+    "A reminder about the sale",
+    "A thank-you to the team"
+   ],
+   "accent": [
+    255,
+    150,
+    40
+   ],
+   "say": "Monday morning and you still have six staff emails to write? Here's how to get all of them done in one prompt."
+  },
+  {
+   "kicker": "One prompt",
+   "title": "Ask for the whole week at once",
+   "bullets": [
+    "List what each email is about",
+    "Say who reads it",
+    "Ask for short and friendly"
+   ],
+   "accent": [
+    0,
+    200,
+    170
+   ],
+   "chat": {
+    "user": "Write 5 short emails to my store team for this week: Monday schedule change, Tuesday sale reminder, Wednesday new product, Thursday safety tip, Friday thank-you. Friendly, under 60 words each.",
+    "ai": "(Example) Monday: Hi team, quick heads up: Saturday opening moves to 9 AM..."
+   },
+   "say": "List what each email needs to say, who reads it, and ask for short and friendly. AI writes all five as drafts in one go."
+  },
+  {
+   "kicker": "Before you send",
+   "title": "Read every one first",
+   "bullets": [
+    "Fix names, dates and times",
+    "Add your own voice",
+    "Prompt is in the description"
+   ],
+   "accent": [
+    0,
+    175,
+    255
+   ],
+   "say": "Then read every one and fix the names, dates and times before you send. The prompt is in the description. Subscribe for tomorrow's prompt."
+  }
+ ]
+}

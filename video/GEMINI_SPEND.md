@@ -49,4 +49,5 @@ Never: re-enhancing cached photos, AI images for tip posts (real photos score hi
 | 2026-11 | Nov 9 | Re-recorded 10 Run It With AI videos (~42 TTS takes) after the TTS read the style direction aloud; ~80 flash transcription checks | ~$0.35 (estimate) |
 | 2026-11 | Nov 12 | Transcribed Meddy's 18 s presenter clip (1 flash call) | ~$0.01 |
 | 2026-11 | Nov 15 | Run It With AI lesson 5 + 3 Shorts: 18 TTS takes, 2 illustrations, 4 transcription checks | ~$0.25 (estimate) |
-| **2026-11** | | **Cap $10** | **≈ $4.50–4.70 so far (estimates). Use Gemini only for photo clean-up and the occasional key video; prefer real job photos.** |
+| 2026-11 | Nov 29 | Run It With AI: 2 Shorts (6 TTS takes) + 2 transcription checks; Amazon pro-apps check (1 search call) | ~$0.06 (estimate) |
+| **2026-11** | | **Cap $10** | **≈ $4.60–4.80 so far (estimates).** |
