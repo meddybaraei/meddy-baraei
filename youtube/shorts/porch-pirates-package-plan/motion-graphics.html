@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#0b1020;--panel:#151c33;--ink:#f3f5fb;--mute:#8d97b5;--amber:#ffb020;--violet:#a78bfa;--teal:#2dd4bf;--red:#ff4d5e;--blue:#60a5fa}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Inter,sans-serif;color:var(--ink)}
+#stage{position:absolute;inset:0}
+#tint{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(255,77,94,.35),transparent 70%);opacity:0}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.035) 2px,transparent 2px);background-size:90px 90px}
+.brand{position:absolute;top:70px;left:0;right:0;text-align:center;font:700 30px Inter;letter-spacing:6px;color:var(--mute);opacity:.7}
+.scene{position:absolute;inset:0;opacity:0}
+.a{position:absolute;opacity:0}
+.kicker{left:0;right:0;text-align:center;font:600 34px Inter;letter-spacing:8px;color:var(--mute)}
+.big{left:70px;right:70px;text-align:center;font:800 100px/1.05 "Inter Display",Inter;letter-spacing:-2px}
+.mid{left:70px;right:70px;text-align:center;font:700 62px/1.15 "Inter Display",Inter}
+.card{left:100px;right:100px;min-height:190px;border-radius:36px;background:var(--panel);border:4px solid;display:flex;align-items:center;gap:36px;padding:24px 46px;font:800 64px/1.1 "Inter Display",Inter}
+.card .n{flex:none;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 54px Inter;color:var(--bg)}
+.chip{left:140px;right:140px;min-height:140px;padding:20px 30px;border-radius:30px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;font:700 52px/1.2 Inter;border:3px solid rgba(255,255,255,.08)}
+.chips{left:80px;right:80px;display:flex;justify-content:center;gap:26px}
+.chips div{width:140px;height:140px;border-radius:28px;background:var(--panel);border:3px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font:800 60px "JetBrains Mono"}
+.badge{right:90px;padding:16px 32px;border-radius:24px;font:800 52px "JetBrains Mono";background:#000;border:3px solid var(--mute);color:var(--ink)}
+.warn{left:90px;right:90px;border-radius:32px;padding:36px 44px;background:rgba(255,77,94,.12);border:4px solid var(--red);font:700 54px/1.25 Inter;text-align:center}
+#cap{position:absolute;left:60px;right:60px;bottom:150px;text-align:center;font:700 50px/1.25 Inter;color:#fff}
+#cap span{background:rgba(0,0,0,.6);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+</style></head><body>
+<div id="stage"><div class="grid"></div><div id="tint"></div><div class="brand">NOVAPROHOME</div><div id="scenes"></div><div id="cap"></div></div>
+<script>
+const SPEC={"slug": "porch-pirates-package-plan", "title": "Your Doorbell Recorded the Thief. The Box Is Still Gone. | Smart Home Fixes #6", "beats": [{"text": "Package season. A doorbell that only records the thief is too late.", "start": 0.0, "end": 3.082}, {"text": "Here's the Package Drop Plan.", "start": 3.514, "end": 4.452}, {"text": "One: a motion zone where boxes land, so you're alerted the moment one arrives.", "start": 4.925, "end": 8.33}, {"text": "Two: drop-off out of street view.", "start": 8.66, "end": 10.369}, {"text": "Three: answer through the doorbell, even from work.", "start": 10.837, "end": 12.949}, {"text": "Upgrade: a smart lock gives a neighbor a code to bring boxes in.", "start": 13.414, "end": 16.148}, {"text": "Where do your packages land?", "start": 16.612, "end": 17.499}, {"text": "We're a small local business aiming for 100 subscribers by December 31. Subscribe, it helps.", "start": 17.952, "end": 20.93}, {"text": "Follow for number 7: holiday vacation mode. Free quote at novaprohome.com.", "start": 21.3, "end": 26.211}], "scenes": [{"from": 0, "to": 0, "els": [{"t": "kicker", "top": 170, "html": "SMART HOME FIXES #6", "at": 0}, {"t": "mid", "top": 250, "html": "<svg width=\"760\" height=\"560\" viewBox=\"0 0 760 560\" style=\"display:block;margin:0 auto\"><rect width=\"760\" height=\"560\" rx=\"36\" fill=\"#10162a\"/><rect x=\"60\" y=\"440\" width=\"640\" height=\"14\" fill=\"#2a3358\"/><rect x=\"90\" y=\"140\" width=\"170\" height=\"300\" rx=\"8\" fill=\"#1d2440\" stroke=\"#2a3358\" stroke-width=\"6\"/><rect x=\"300\" y=\"200\" width=\"44\" height=\"64\" rx=\"10\" fill=\"#151c33\" stroke=\"#8d97b5\" stroke-width=\"4\"/><circle cx=\"322\" cy=\"226\" r=\"10\" fill=\"#2dd4bf\"/><circle cx=\"560\" cy=\"250\" r=\"34\" fill=\"#0b1020\"/><rect x=\"525\" y=\"285\" width=\"72\" height=\"130\" rx=\"28\" fill=\"#0b1020\"/><rect x=\"586\" y=\"300\" width=\"92\" height=\"74\" rx=\"6\" fill=\"#c08a4a\"/><path d=\"M586 336h92M632 300v74\" stroke=\"#8a5a2b\" stroke-width=\"5\"/><path d=\"M540 415l-20 30M580 415l18 30\" stroke=\"#0b1020\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"470\" y=\"40\" width=\"250\" height=\"56\" rx=\"14\" fill=\"#000\"/><text x=\"595\" y=\"78\" fill=\"#ff4d5e\" font-size=\"28\" font-family=\"JetBrains Mono\" font-weight=\"800\" text-anchor=\"middle\">\u25cf REC  too late</text></svg>", "at": 0}, {"t": "chip", "top": 880, "html": "Recording the thief = <span style='color:var(--red)'>too late</span>", "at": 0, "d": 2.0}]}, {"from": 1, "to": 4, "els": [{"t": "big", "top": 220, "color": "amber", "html": "The Package<br>Drop Plan", "at": 1, "pop": true}, {"t": "chip", "top": 500, "html": "1 \u00b7 Zone where boxes land", "at": 2, "d": 0.3}, {"t": "chip", "top": 680, "html": "\ud83d\udcf1 Alert when one arrives", "at": 2, "d": 2.2}, {"t": "chip", "top": 860, "html": "2 \u00b7 Out of street view", "at": 3, "d": 0.3}, {"t": "chip", "top": 1040, "html": "3 \u00b7 Answer via doorbell", "at": 4, "d": 0.3}]}, {"from": 5, "to": 5, "els": [{"t": "card", "top": 330, "color": "teal", "n": "+", "html": "Upgrade: smart lock", "at": 5}, {"t": "mid", "top": 640, "html": "A neighbor gets <span style='color:var(--teal)'>their own code</span><br>to bring boxes inside", "at": 5, "d": 1.2}]}, {"from": 6, "to": 8, "els": [{"t": "big", "top": 260, "html": "Where do your packages <span style='color:var(--amber)'>land?</span>", "at": 6, "pop": true}, {"t": "chip", "top": 680, "html": "Goal: <b>100 subscribers</b> by Dec 31", "at": 7}, {"t": "mid", "top": 880, "html": "Follow for <b style='color:var(--teal)'>#7: holiday<br>vacation mode</b>", "at": 8}, {"t": "mid", "top": 1110, "html": "Free quote at<br><b style='color:var(--teal)'>novaprohome.com</b>", "at": 8, "d": 2.2}]}]};
+const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const B=SPEC.beats; // [{text,start,end}]
+const root=document.getElementById('scenes');const scenes=[],els=[];
+SPEC.scenes.forEach(sc=>{
+  const s=document.createElement('div');s.className='scene';root.appendChild(s);
+  const a=sc.from===0?-1:B[sc.from].start-0.05,b=sc.to+1<B.length?B[sc.to+1].start-0.15:1e9;scenes.push({s,a,b}); // first scene is on screen from frame 0
+  sc.els.forEach(e=>{
+    const d=document.createElement('div');d.className='a '+e.t;d.style.top=e.top+'px';
+    if(e.color){d.style.borderColor=`var(--${e.color})`;if(e.t!=='card'&&e.t!=='chip'&&e.t!=='warn')d.style.color=`var(--${e.color})`}
+    if(e.t==='card')d.innerHTML=`<div class="n" style="background:var(--${e.color})">${e.n}</div><div>${e.html}</div>`;
+    else if(e.t==='chips')d.innerHTML=e.items.map(x=>`<div>${x}</div>`).join('');
+    else if(e.t==='chip')d.innerHTML=`<div>${e.html}</div>`; // one flex child so inline spans don't split into columns
+    else d.innerHTML=e.html;
+    s.appendChild(d);
+    els.push({d,t:e.at===0&&!e.d?-1:B[e.at].start+(e.d||0),pop:!!e.pop,dim:e.dimAt!=null?B[e.dimAt].start:null});
+  });
+});
+window.render=function(t){
+  for(const{s,a,b}of scenes){s.style.opacity=Math.max(0,Math.min(ease((t-a)/.3),1-ease((t-b)/.3)));s.style.transform=`translateY(${(1-ease((t-a)/.4))*40-ease((t-b)/.3)*40}px)`}
+  for(const{d,t:ti,pop,dim}of els){const p=(t-ti)/.45;d.style.opacity=ease(p*1.6)*(dim!=null&&t>dim?.35:1);d.style.transform=pop?`scale(${.6+.4*back(p)})`:`translateY(${(1-ease(p))*50}px)`}
+  const tb=SPEC.tintBeat;document.getElementById('tint').style.opacity=tb!=null&&t>=B[tb].start&&t<B[tb].end+.3?.55+.35*Math.sin((t-B[tb].start)*7):0;
+  let c='';for(const x of B)if(t>=x.start-.05)c=x.cap||x.text;document.getElementById('cap').innerHTML=c?`<span>${c}</span>`:'';
+};
+render(0);
+</script></body></html>

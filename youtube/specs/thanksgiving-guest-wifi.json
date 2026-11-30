@@ -1,0 +1,158 @@
+{
+ "slug": "thanksgiving-guest-wifi",
+ "title": "\"What's the Wi-Fi Password?\" Fix It Before Thanksgiving | Smart Home Fixes #5",
+ "beats": [
+  {
+   "text": "Thanksgiving question number one: what's the Wi-Fi password? Don't give out your main one."
+  },
+  {
+   "text": "Here's the Guest Network Rule."
+  },
+  {
+   "text": "Turn on a guest network in your router app. Guests get internet, not your cameras or locks."
+  },
+  {
+   "text": "Then share it as a QR code. They scan, they're on."
+  },
+  {
+   "text": "Dead zones at the dinner table? We install whole-home Wi-Fi too."
+  },
+  {
+   "text": "Do you have a guest network yet?"
+  },
+  {
+   "text": "We're a small local business aiming for 100 subscribers by December 31. Subscribing helps a lot."
+  },
+  {
+   "text": "Follow for number 6: stopping porch pirates. Free quote at novaprohome.com."
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 0,
+   "els": [
+    {
+     "t": "kicker",
+     "top": 170,
+     "html": "SMART HOME FIXES #5",
+     "at": 0
+    },
+    {
+     "t": "mid",
+     "top": 250,
+     "html": "<svg width=\"760\" height=\"540\" viewBox=\"0 0 760 540\" style=\"display:block;margin:0 auto\"><rect width=\"760\" height=\"540\" rx=\"36\" fill=\"#141b33\"/><rect x=\"50\" y=\"60\" width=\"610\" height=\"110\" rx=\"34\" fill=\"#2a3358\"/><text x=\"100\" y=\"128\" fill=\"#f3f5fb\" font-size=\"33\" font-family=\"Inter\" font-weight=\"700\">🦃 What's the Wi-Fi password?</text><rect x=\"250\" y=\"200\" width=\"460\" height=\"110\" rx=\"34\" fill=\"#2a3358\"/><text x=\"285\" y=\"268\" fill=\"#f3f5fb\" font-size=\"33\" font-family=\"Inter\" font-weight=\"700\">👵 Same as last year?</text><rect x=\"50\" y=\"340\" width=\"540\" height=\"110\" rx=\"34\" fill=\"#2a3358\"/><text x=\"100\" y=\"408\" fill=\"#f3f5fb\" font-size=\"33\" font-family=\"Inter\" font-weight=\"700\">🧒 It says wrong password</text></svg>",
+     "at": 0
+    },
+    {
+     "t": "chip",
+     "top": 880,
+     "html": "Don't give out your <span style='color:var(--red)'>main</span> password",
+     "at": 0,
+     "d": 3.2
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "els": [
+    {
+     "t": "big",
+     "top": 220,
+     "color": "teal",
+     "html": "The Guest<br>Network Rule",
+     "at": 1,
+     "pop": true
+    },
+    {
+     "t": "mid",
+     "top": 520,
+     "html": "<svg width=\"760\" height=\"480\" viewBox=\"0 0 760 480\" style=\"display:block;margin:0 auto\"><rect x=\"30\" y=\"40\" width=\"330\" height=\"400\" rx=\"30\" fill=\"#151c33\" stroke=\"#a78bfa\" stroke-width=\"6\"/><text x=\"60\" y=\"105\" fill=\"#a78bfa\" font-size=\"42\" font-family=\"Inter\" font-weight=\"800\">HOME</text><text x=\"60\" y=\"180\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">📷 Cameras</text><text x=\"60\" y=\"240\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">🔒 Locks</text><text x=\"60\" y=\"300\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">💻 Computers</text><text x=\"60\" y=\"360\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">📶 Internet</text><rect x=\"400\" y=\"40\" width=\"330\" height=\"400\" rx=\"30\" fill=\"#151c33\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><text x=\"430\" y=\"105\" fill=\"#2dd4bf\" font-size=\"42\" font-family=\"Inter\" font-weight=\"800\">GUEST</text><text x=\"430\" y=\"180\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">📶 Internet</text><text x=\"430\" y=\"240\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\"></text><text x=\"430\" y=\"300\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">✕ No cameras</text><text x=\"430\" y=\"360\" fill=\"#f3f5fb\" font-size=\"34\" font-family=\"Inter\" font-weight=\"600\">✕ No locks</text></svg>",
+     "at": 2,
+     "d": 0.4
+    },
+    {
+     "t": "chip",
+     "top": 1060,
+     "html": "Guests get internet <b>only</b>",
+     "at": 2,
+     "d": 2.4
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "els": [
+    {
+     "t": "mid",
+     "top": 260,
+     "html": "<svg width=\"488\" height=\"488\" viewBox=\"0 0 488 488\" style=\"display:block;margin:0 auto\"><rect width=\"488\" height=\"488\" rx=\"28\" fill=\"#fff\"/><rect x=\"40\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"232\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"256\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"328\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"40\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"208\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"232\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"256\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"64\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"208\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"88\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"112\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"112\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"112\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"112\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"112\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"208\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"232\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"328\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"136\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"256\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"160\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"184\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"184\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"184\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"184\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"184\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"184\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"208\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"232\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"256\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"328\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"208\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"328\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"232\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"256\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"256\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"232\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"256\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"328\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"280\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"304\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"304\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"304\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"304\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"304\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"304\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"208\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"232\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"328\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"328\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"160\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"352\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"88\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"136\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"184\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"280\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"424\" y=\"376\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"64\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"208\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"304\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"352\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"376\" y=\"400\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"112\" y=\"424\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"400\" y=\"424\" width=\"24\" height=\"24\" fill=\"#0b1020\"/><rect x=\"40\" y=\"40\" width=\"120\" height=\"120\" fill=\"#0b1020\"/><rect x=\"60\" y=\"60\" width=\"80\" height=\"80\" fill=\"#fff\"/><rect x=\"80\" y=\"80\" width=\"40\" height=\"40\" fill=\"#0b1020\"/><rect x=\"328\" y=\"40\" width=\"120\" height=\"120\" fill=\"#0b1020\"/><rect x=\"348\" y=\"60\" width=\"80\" height=\"80\" fill=\"#fff\"/><rect x=\"368\" y=\"80\" width=\"40\" height=\"40\" fill=\"#0b1020\"/><rect x=\"40\" y=\"328\" width=\"120\" height=\"120\" fill=\"#0b1020\"/><rect x=\"60\" y=\"348\" width=\"80\" height=\"80\" fill=\"#fff\"/><rect x=\"80\" y=\"368\" width=\"40\" height=\"40\" fill=\"#0b1020\"/></svg>",
+     "at": 3,
+     "pop": true
+    },
+    {
+     "t": "chip",
+     "top": 820,
+     "html": "📱 Scan → connected",
+     "at": 3,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "to": 4,
+   "els": [
+    {
+     "t": "card",
+     "top": 330,
+     "color": "blue",
+     "n": "+",
+     "html": "Whole-home Wi-Fi, no dead zones",
+     "at": 4
+    },
+    {
+     "t": "mid",
+     "top": 640,
+     "html": "Even at the <span style='color:var(--blue)'>dinner table</span>",
+     "at": 4,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "els": [
+    {
+     "t": "big",
+     "top": 260,
+     "html": "Do you have a <span style='color:var(--teal)'>guest network</span> yet?",
+     "at": 5,
+     "pop": true
+    },
+    {
+     "t": "chip",
+     "top": 680,
+     "html": "Goal: <b>100 subscribers</b> by Dec 31",
+     "at": 6
+    },
+    {
+     "t": "mid",
+     "top": 880,
+     "html": "Follow for <b style='color:var(--teal)'>#6: stopping<br>porch pirates</b>",
+     "at": 7
+    },
+    {
+     "t": "mid",
+     "top": 1110,
+     "html": "Free quote at<br><b style='color:var(--teal)'>novaprohome.com</b>",
+     "at": 7,
+     "d": 2.2
+    }
+   ]
+  }
+ ]
+}
