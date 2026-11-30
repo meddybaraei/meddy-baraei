@@ -237,3 +237,12 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 ## Nov 30: Meddy said "Go" to the recommendation
 - Run It With AI weekly production paused (scheduled task disabled). The 2 Shorts for Dec 1-2 still post. Effort moves to NovaProHome.
 - New founder-style Short (the format that got 557 views): "The First Thing I Check on Every Doorbell Job" (weak transformer signs; Ring specs: Wired 10-24 VAC, Plus/Pro/4K Pro 16-24 VAC). YouTube Dec 1 4:30 PM, TikTok Dec 1 6 PM, Facebook Reel Dec 2 noon.
+
+## Weekly review: Nov 23–29 (vs Nov 16–22)
+- YouTube Shorts views (posted that week): 262 vs 988 (425 without the 563-view founder Short). Subs 8 (flat).
+- Facebook post/reel reach total: 572 vs 393. Top: Guest Wi-Fi reel 205, Black Friday "don't open the box" 189. Bottom: Small Business Saturday 13, gratitude 17. Followers 11 (flat).
+- TikTok views: 265 vs 503. Top: Guest Wi-Fi 75, closing gift 71. Bottom: Thanksgiving travel 21. Followers 7.
+- LinkedIn followers 13 (flat; up from 9 two weeks ago).
+- Leads in comments: none (only our own pinned questions).
+- Trend: generic holiday/gratitude posts are the weakest everywhere. Practical "fix/check this" tips and the founder angle win.
+- Changes applied: founder transformer Short scheduled (YT Dec 1 4:30 PM, TikTok Dec 1 6 PM, FB+LinkedIn Dec 2 noon); Cyber Monday FB posts (Nov 30, Dec 3) cut to 2-line captions with a question, link and phone moved to the first comment; no more pure holiday/gratitude posts. Next week: one founder-style Short plus tip #6 (Ring doorbell without drilling).
