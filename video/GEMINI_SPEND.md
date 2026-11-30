@@ -51,3 +51,5 @@ Never: re-enhancing cached photos, AI images for tip posts (real photos score hi
 | 2026-11 | Nov 15 | Run It With AI lesson 5 + 3 Shorts: 18 TTS takes, 2 illustrations, 4 transcription checks | ~$0.25 (estimate) |
 | 2026-11 | Nov 29 | Run It With AI: 2 Shorts (6 TTS takes) + 2 transcription checks; Amazon pro-apps check (1 search call) | ~$0.06 (estimate) |
 | **2026-11** | | **Cap $10** | **≈ $4.60–4.80 so far (estimates).** |
+
+- 2026-11-30: Smart Home Fixes #6 (other session) — 2 TTS takes (~77 s) + ~160 flash transcription calls; est. $0.10–0.20 (not measured).

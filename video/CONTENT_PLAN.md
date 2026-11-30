@@ -246,3 +246,4 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 - Leads in comments: none (only our own pinned questions).
 - Trend: generic holiday/gratitude posts are the weakest everywhere. Practical "fix/check this" tips and the founder angle win.
 - Changes applied: founder transformer Short scheduled (YT Dec 1 4:30 PM, TikTok Dec 1 6 PM, FB+LinkedIn Dec 2 noon); Cyber Monday FB posts (Nov 30, Dec 3) cut to 2-line captions with a question, link and phone moved to the first comment; no more pure holiday/gratitude posts. Next week: one founder-style Short plus tip #6 (Ring doorbell without drilling).
+- Smart Home Fixes #6 "Package Drop Plan" (from the motion-graphics session, commit d467ac4, AI-labeled): YouTube Thu Dec 3 7:05 PM, FB Reel Fri Dec 4 noon, TikTok Fri Dec 4 6 PM. #7 (holiday vacation mode) is planned for Dec 10.
