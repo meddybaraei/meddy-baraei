@@ -233,3 +233,7 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 - Changes: Smart Home Fixes #4 (Nov 21-22) and #5 guest Wi-Fi (YouTube/TikTok Nov 24 7 PM, Facebook Nov 25 6:30 PM) scheduled, AI-labeled. YouTube + TikTok filled Nov 27 (Black Friday buyers) and Nov 28 (Small Business Saturday). Run It With AI lesson 5 Nov 21, Shorts Nov 22 and 24.
 - Next: more founder-style Shorts; ask Meddy for a 15-second phone clip on camera.
 - Amazon Professional Services provider applications: still "temporarily closed" (checked Nov 23).
+
+## Nov 30: Meddy said "Go" to the recommendation
+- Run It With AI weekly production paused (scheduled task disabled). The 2 Shorts for Dec 1-2 still post. Effort moves to NovaProHome.
+- New founder-style Short (the format that got 557 views): "The First Thing I Check on Every Doorbell Job" (weak transformer signs; Ring specs: Wired 10-24 VAC, Plus/Pro/4K Pro 16-24 VAC). YouTube Dec 1 4:30 PM, TikTok Dec 1 6 PM, Facebook Reel Dec 2 noon.
