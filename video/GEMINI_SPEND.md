@@ -40,7 +40,6 @@ Never: re-enhancing cached photos, AI images for tip posts (real photos score hi
 | 2026-11 | Nov 2 | Run It With AI: 2 Shorts (7 TTS takes) + video 2 (11 TTS takes, 3 illustrations) | ~$0.27 (estimate) |
 | 2026-11 | Nov 3 | Re-recorded 2 Short openings with joke hooks (2 TTS takes) | ~$0.02 (estimate) |
 | 2026-11 | Nov 3 | Run It With AI: 3 more Shorts (9 TTS takes) + 4 failed YouTube-link analysis calls | ~$0.06 (estimate) |
-| 2026-11 | Nov 30 | Smart Home Fixes #6 (motion-graphics session): 2 TTS takes (~77 s), ~160 flash transcription calls | ~$0.10–0.20 (estimate) |
 | 2026-11 | Nov 3 | Run It With AI: 3 Make-Money-With-AI Shorts (9 TTS takes) | ~$0.05 (estimate) |
 | 2026-11 | Nov 4 | Gemini 3.5 Flash + Google Search: follower-growth review (1 call, ~5.5k tokens) | ~$0.02 |
 | 2026-11 | Nov 4 | Gemini + Google Search: AI-recommendation baseline (2 questions) + 3 failed YouTube-link calls | ~$0.03 |
@@ -51,4 +50,5 @@ Never: re-enhancing cached photos, AI images for tip posts (real photos score hi
 | 2026-11 | Nov 12 | Transcribed Meddy's 18 s presenter clip (1 flash call) | ~$0.01 |
 | 2026-11 | Nov 15 | Run It With AI lesson 5 + 3 Shorts: 18 TTS takes, 2 illustrations, 4 transcription checks | ~$0.25 (estimate) |
 | 2026-11 | Nov 29 | Run It With AI: 2 Shorts (6 TTS takes) + 2 transcription checks; Amazon pro-apps check (1 search call) | ~$0.06 (estimate) |
-| **2026-11** | | **Cap $10** | **≈ $4.60–4.80 so far (estimates).** |
+| 2026-11 | Nov 30 | Smart Home Fixes #6 (motion-graphics session): 2 TTS takes (~77 s), ~160 flash transcription calls | ~$0.10–0.20 (estimate) |
+| **2026-11** | | **Cap $10** | **≈ $4.70–5.00 so far (estimates).** |
