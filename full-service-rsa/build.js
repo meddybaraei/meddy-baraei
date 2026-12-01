@@ -96,7 +96,7 @@ async function pdf() {
   await page.pdf({
     path: OUT_PDF, format: 'Letter', printBackground: true, preferCSSPageSize: true, scale: 0.88,
     displayHeaderFooter: true, headerTemplate: '<div></div>',
-    footerTemplate: `<div style="width:100%;font-family:Inter,Arial;font-size:7.5pt;color:#7a8291;padding:0 0.65in;display:flex;justify-content:space-between"><span>${esc(book.title)} · Training Book · ${esc(book.version)}</span><span class="pageNumber"></span></div>`,
+    footerTemplate: `<div style="width:100%;font-family:Inter,Arial;font-size:7.5pt;color:#7a8291;padding:0 0.65in;display:flex;justify-content:space-between;align-items:center"><span>${esc(book.title)} · Training Book · ${esc(book.version)}</span>${book.author ? `<span>Put together by ${esc(book.author)}</span>` : ''}<span class="pageNumber"></span></div>`,
   });
   await browser.close();
 }

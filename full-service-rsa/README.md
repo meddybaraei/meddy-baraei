@@ -15,6 +15,8 @@ full-service-rsa/
 │   ├── pos/             ← Scheduling at POS Training Guide
 │   ├── opsman/          ← Retail Operations Manual (Scan Central, pickups, labels, safety)
 │   ├── office/          ← Retail Office Standards & Compliance Guide
+│   ├── protectall/      ← ProtectAll sales sheets, CoolTech pillows, sleep fact sheet
+│   ├── terms/           ← United Sales Terms & Rules (back of invoice)
 │   └── warehouse/       ← Retail Warehouse Standards Guide
 ├── styles/book.css      ← the look of the book (colors, cards, tables, figures)
 ├── templates/chapter-template.html   ← copy this to start a new chapter
@@ -89,7 +91,11 @@ Add another object to `"parts"` in `book.json` with `num`, `title`, `intro`, `bu
 
 ## Open items being tracked in the book
 
-Search the chapters for `class="confirm"` to find every detail still to be confirmed for the pilot, and for `"status": "planned"` in `book.json` to find sections waiting on source material:
+Search the chapters for `class="confirm"` to find every detail still to be confirmed for the pilot, and add `"status": "planned"` in `book.json` to any chapter waiting on source material. Biggest gaps right now:
 
-- 4.6 Returns & cancellations on regular orders (needs the returns policy)
-- 4.7 Protection Plan & damage claims (needs the ProtectAll claim process and SOP RET-0402-01/02)
+- A step-by-step Legacy guide for adding **regular stock SKUs and protection** on the draft invoice (3.2 is written from the screens in the custom-order and POS guides).
+- Who processes cancellations and refunds at United (4.6), and how ProtectAll calls are logged on the invoice (4.7).
+
+## Who to credit
+
+The cover and every page footer read "Put together by …" using `"author"` in `book.json`.

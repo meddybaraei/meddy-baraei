@@ -1,7 +1,7 @@
 {
   "title": "Full Service RSA",
   "subtitle": "New Hire Training Book · United Showroom Pilot",
-  "version": "Draft v2",
+  "version": "Draft v3",
   "date": "December 2026",
   "front": [
     {
@@ -113,7 +113,7 @@
         },
         {
           "id": "2.7",
-          "title": "Protection Plan / Live Life Plan",
+          "title": "Protection Plan (ProtectAll)",
           "label": "The Selling Machine",
           "file": "chapters/2-07-protection-plan-live-life-plan.html"
         },
@@ -134,6 +134,12 @@
           "title": "VIP & follow up",
           "label": "The Selling Machine",
           "file": "chapters/2-10-vip-follow-up.html"
+        },
+        {
+          "id": "2.11",
+          "title": "Which Sales Pro will you be?",
+          "label": "The Selling Machine",
+          "file": "chapters/2-11-four-types-of-sales-pro.html"
         }
       ]
     },
@@ -143,11 +149,12 @@
       "intro": "This is where a Full Service RSA is different. You write it, you get it paid, and you schedule it, and you get it right the first time.",
       "bullets": [
         "Paperwork & approved forms",
-        "Writing the invoice",
+        "Writing a regular invoice",
         "England custom orders",
         "Floor samples",
         "Delivery expectations",
-        "Scheduling at POS"
+        "Scheduling at POS",
+        "Sales Terms & Rules"
       ],
       "chapters": [
         {
@@ -158,13 +165,13 @@
         },
         {
           "id": "3.2",
-          "title": "Writing the invoice",
+          "title": "Writing a regular invoice, start to finish",
           "label": "Writing the order",
           "file": "chapters/3-02-writing-the-invoice.html"
         },
         {
           "id": "3.3",
-          "title": "Custom orders (England)",
+          "title": "Custom orders (England special orders)",
           "label": "Writing the order",
           "file": "chapters/3-03-custom-orders-england.html"
         },
@@ -185,6 +192,12 @@
           "title": "Scheduling delivery at POS",
           "label": "Writing the order",
           "file": "chapters/3-06-scheduling-delivery-at-pos.html"
+        },
+        {
+          "id": "3.7",
+          "title": "Sales Terms & Rules (back of the invoice)",
+          "label": "Writing the order",
+          "file": "chapters/3-07-sales-terms-and-rules.html"
         }
       ]
     },
@@ -235,15 +248,13 @@
           "id": "4.6",
           "title": "Returns & cancellations (regular orders)",
           "label": "After the sale",
-          "file": "chapters/4-06-returns-cancellations.html",
-          "status": "planned"
+          "file": "chapters/4-06-returns-cancellations.html"
         },
         {
           "id": "4.7",
-          "title": "Protection Plan & damage claims",
+          "title": "Protection Plan claims & where problems go",
           "label": "After the sale",
-          "file": "chapters/4-07-protection-plan-damage-claims.html",
-          "status": "planned"
+          "file": "chapters/4-07-protection-plan-damage-claims.html"
         }
       ]
     },
@@ -299,7 +310,8 @@
       "bullets": [
         "Receiving stock transfers",
         "Labels, storage & layouts",
-        "Safe handling & equipment"
+        "Safe handling & equipment",
+        "Warehouse checklist"
       ],
       "chapters": [
         {
@@ -319,11 +331,22 @@
           "title": "Safe handling & equipment",
           "label": "Back of house",
           "file": "chapters/9-03-safe-handling-equipment.html"
+        },
+        {
+          "id": "A.4",
+          "title": "Warehouse checklist: where everything goes",
+          "label": "Back of house",
+          "file": "chapters/9-04-warehouse-checklist.html"
         }
       ]
     }
   ],
   "revisions": [
+    {
+      "version": "Draft v3",
+      "date": "December 2026",
+      "changes": "Added 'Put together by Meddy Baraei' to the cover and every page footer. Rewrote 3.2 as a full regular-invoice walkthrough (draft, SKUs, delivery, protection, commit, payment, Set Invoice checklist, scheduling). New 3.7 Sales Terms & Rules (United invoice). Wrote 4.6 Returns & cancellations and 4.7 Protection Plan claims (previously planned). Expanded 2.7 with all ProtectAll plans, coverage, real claim results, handouts and a quiz. Added sleep facts and CoolTech pillows to 2.8, new 2.11 Four types of Sales Pro, and A.4 Warehouse checklist."
+    },
     {
       "version": "Draft v2",
       "date": "December 2026",
@@ -335,5 +358,6 @@
       "changes": "First draft: Parts 1–5 combining the Selling Machine with Full Service operations."
     }
   ],
-  "pdf": "Full-Service-RSA-Training-Book.pdf"
+  "pdf": "Full-Service-RSA-Training-Book.pdf",
+  "author": "Meddy Baraei"
 }
