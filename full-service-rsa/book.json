@@ -1,0 +1,363 @@
+{
+  "title": "Full Service RSA",
+  "subtitle": "New Hire Training Book · United Showroom Pilot",
+  "version": "Draft v3",
+  "date": "December 2026",
+  "front": [
+    {
+      "file": "chapters/00-cover.html",
+      "raw": true,
+      "class": "cover"
+    },
+    {
+      "file": "chapters/00-welcome.html",
+      "raw": true
+    }
+  ],
+  "parts": [
+    {
+      "num": "01",
+      "title": "Getting Started",
+      "intro": "Who we are, how your days run, and how your paycheck is built. Learn this part in your first two days.",
+      "bullets": [
+        "Your logins & tools",
+        "Time 2 Shine",
+        "Schedules & shift trades",
+        "Training standards",
+        "Your pay plan",
+        "10-10-10 & KPIs"
+      ],
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "Your first days & your logins",
+          "label": "Getting started",
+          "file": "chapters/1-01-your-first-days-your-logins.html"
+        },
+        {
+          "id": "1.2",
+          "title": "Schedules, shifts & training standards",
+          "label": "Getting started",
+          "file": "chapters/1-02-schedules-shifts-training-standards.html"
+        },
+        {
+          "id": "1.3",
+          "title": "How you earn",
+          "label": "Getting started",
+          "file": "chapters/1-03-how-you-earn.html"
+        },
+        {
+          "id": "1.4",
+          "title": "What winning looks like",
+          "label": "Getting started",
+          "file": "chapters/1-04-what-winning-looks-like.html"
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "title": "The Selling Machine",
+      "intro": "Not a script. It is a proven, repeatable process, and you bring your own personality to it. The science is the gears. The art is how you deliver them.",
+      "bullets": [
+        "R-Way 451 Formula",
+        "5 Driven Actions",
+        "The four gears",
+        "Payments & protection",
+        "Healthy Sleep",
+        "Product & VIP"
+      ],
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "The R-Way 451 Formula",
+          "label": "The Selling Machine",
+          "file": "chapters/2-01-the-r-way-451-formula.html"
+        },
+        {
+          "id": "2.2",
+          "title": "Relationship",
+          "label": "The Selling Machine",
+          "file": "chapters/2-02-relationship.html",
+          "gear": "R",
+          "gearLabel": "Gear 1"
+        },
+        {
+          "id": "2.3",
+          "title": "Winning Their Trust",
+          "label": "The Selling Machine",
+          "file": "chapters/2-03-winning-their-trust.html",
+          "gear": "W",
+          "gearLabel": "Gear 2"
+        },
+        {
+          "id": "2.4",
+          "title": "Appeal to Style, Comfort, Value",
+          "label": "The Selling Machine",
+          "file": "chapters/2-04-appeal-to-style-comfort-value.html",
+          "gear": "A",
+          "gearLabel": "Gear 3"
+        },
+        {
+          "id": "2.5",
+          "title": "Yes. Yes. Yes.",
+          "label": "The Selling Machine",
+          "file": "chapters/2-05-yes-yes-yes.html",
+          "gear": "Y",
+          "gearLabel": "Gear 4"
+        },
+        {
+          "id": "2.6",
+          "title": "Payments & financing",
+          "label": "The Selling Machine",
+          "file": "chapters/2-06-payments-financing.html"
+        },
+        {
+          "id": "2.7",
+          "title": "Protection Plan (ProtectAll)",
+          "label": "The Selling Machine",
+          "file": "chapters/2-07-protection-plan-live-life-plan.html"
+        },
+        {
+          "id": "2.8",
+          "title": "Healthy Sleep & the Rest Test",
+          "label": "The Selling Machine",
+          "file": "chapters/2-08-healthy-sleep-the-rest-test.html"
+        },
+        {
+          "id": "2.9",
+          "title": "Know your product",
+          "label": "The Selling Machine",
+          "file": "chapters/2-09-know-your-product.html"
+        },
+        {
+          "id": "2.10",
+          "title": "VIP & follow up",
+          "label": "The Selling Machine",
+          "file": "chapters/2-10-vip-follow-up.html"
+        },
+        {
+          "id": "2.11",
+          "title": "Which Sales Pro will you be?",
+          "label": "The Selling Machine",
+          "file": "chapters/2-11-four-types-of-sales-pro.html"
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "title": "Writing & Closing the Order",
+      "intro": "This is where a Full Service RSA is different. You write it, you get it paid, and you schedule it, and you get it right the first time.",
+      "bullets": [
+        "Paperwork & approved forms",
+        "Writing a regular invoice",
+        "England custom orders",
+        "Floor samples",
+        "Delivery expectations",
+        "Scheduling at POS",
+        "Sales Terms & Rules"
+      ],
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Sales paperwork & approved forms",
+          "label": "Writing the order",
+          "file": "chapters/3-01-sales-paperwork-approved-forms.html"
+        },
+        {
+          "id": "3.2",
+          "title": "Writing a regular invoice, start to finish",
+          "label": "Writing the order",
+          "file": "chapters/3-02-writing-the-invoice.html"
+        },
+        {
+          "id": "3.3",
+          "title": "Custom orders (England special orders)",
+          "label": "Writing the order",
+          "file": "chapters/3-03-custom-orders-england.html"
+        },
+        {
+          "id": "3.4",
+          "title": "Selling floor samples",
+          "label": "Writing the order",
+          "file": "chapters/3-04-selling-floor-samples.html"
+        },
+        {
+          "id": "3.5",
+          "title": "Setting delivery expectations",
+          "label": "Writing the order",
+          "file": "chapters/3-05-setting-delivery-expectations.html"
+        },
+        {
+          "id": "3.6",
+          "title": "Scheduling delivery at POS",
+          "label": "Writing the order",
+          "file": "chapters/3-06-scheduling-delivery-at-pos.html"
+        },
+        {
+          "id": "3.7",
+          "title": "Sales Terms & Rules (back of the invoice)",
+          "label": "Writing the order",
+          "file": "chapters/3-07-sales-terms-and-rules.html"
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "title": "After the Sale",
+      "intro": "The sale isn't the finish line. Full Service means the Guest comes back to <em>you</em> for pickups, questions, exchanges and fixes, and you know exactly what to do.",
+      "bullets": [
+        "Customer pickups",
+        "90-Day Comfort Exchange",
+        "Damaged product",
+        "Retail Office standards",
+        "Warehouse standards",
+        "Showroom standards"
+      ],
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Customer pickups",
+          "label": "After the sale",
+          "file": "chapters/4-01-customer-pickups.html"
+        },
+        {
+          "id": "4.2",
+          "title": "The 90-Day Comfort Exchange",
+          "label": "After the sale",
+          "file": "chapters/4-02-the-90-day-comfort-exchange.html"
+        },
+        {
+          "id": "4.3",
+          "title": "Damaged product & service",
+          "label": "After the sale",
+          "file": "chapters/4-03-damaged-product-service.html"
+        },
+        {
+          "id": "4.4",
+          "title": "Retail Office standards",
+          "label": "After the sale",
+          "file": "chapters/4-04-retail-office-standards.html"
+        },
+        {
+          "id": "4.5",
+          "title": "Warehouse & showroom standards",
+          "label": "After the sale",
+          "file": "chapters/4-05-warehouse-showroom-standards.html"
+        },
+        {
+          "id": "4.6",
+          "title": "Returns & cancellations (regular orders)",
+          "label": "After the sale",
+          "file": "chapters/4-06-returns-cancellations.html"
+        },
+        {
+          "id": "4.7",
+          "title": "Protection Plan claims & where problems go",
+          "label": "After the sale",
+          "file": "chapters/4-07-protection-plan-damage-claims.html"
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "title": "Your Training Plan",
+      "intro": "Eight weeks from your first day to fully certified Full Service RSA: Selling Machine first, operations next, then full ownership of your Guests.",
+      "bullets": [
+        "Week 1, day by day",
+        "Weeks 2–8 roadmap",
+        "Practice scenarios",
+        "Certification checklist",
+        "Quick reference",
+        "Glossary"
+      ],
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Week 1, day by day",
+          "label": "Training plan",
+          "file": "chapters/5-01-week-1-day-by-day.html"
+        },
+        {
+          "id": "5.2",
+          "title": "Weeks 2 to 8 roadmap",
+          "label": "Training plan",
+          "file": "chapters/5-02-weeks-2-to-8-roadmap.html"
+        },
+        {
+          "id": "5.3",
+          "title": "Full Service practice scenarios",
+          "label": "Training plan",
+          "file": "chapters/5-03-full-service-practice-scenarios.html"
+        },
+        {
+          "id": "5.4",
+          "title": "Certification checklist",
+          "label": "Training plan",
+          "file": "chapters/5-04-certification-checklist.html"
+        },
+        {
+          "id": "5.5",
+          "title": "The numbers to know cold",
+          "label": "Quick reference",
+          "file": "chapters/5-05-the-numbers-to-know-cold.html"
+        }
+      ]
+    },
+    {
+      "num": "A",
+      "title": "Appendix: Back of House",
+      "intro": "Reference pages for the work behind the showroom. You won't do all of it, but knowing how it works makes you a better Full Service RSA.",
+      "bullets": [
+        "Receiving stock transfers",
+        "Labels, storage & layouts",
+        "Safe handling & equipment",
+        "Warehouse checklist"
+      ],
+      "chapters": [
+        {
+          "id": "A.1",
+          "title": "Receiving stock transfers",
+          "label": "Back of house",
+          "file": "chapters/9-01-receiving-stock-transfers.html"
+        },
+        {
+          "id": "A.2",
+          "title": "Product labels, storage & layouts",
+          "label": "Back of house",
+          "file": "chapters/9-02-product-labels-storage-layouts.html"
+        },
+        {
+          "id": "A.3",
+          "title": "Safe handling & equipment",
+          "label": "Back of house",
+          "file": "chapters/9-03-safe-handling-equipment.html"
+        },
+        {
+          "id": "A.4",
+          "title": "Warehouse checklist: where everything goes",
+          "label": "Back of house",
+          "file": "chapters/9-04-warehouse-checklist.html"
+        }
+      ]
+    }
+  ],
+  "revisions": [
+    {
+      "version": "Draft v3",
+      "date": "December 2026",
+      "changes": "Added 'Put together by Meddy Baraei' to the cover and every page footer. Rewrote 3.2 as a full regular-invoice walkthrough (draft, SKUs, delivery, protection, commit, payment, Set Invoice checklist, scheduling). New 3.7 Sales Terms & Rules (United invoice). Wrote 4.6 Returns & cancellations and 4.7 Protection Plan claims (previously planned). Expanded 2.7 with all ProtectAll plans, coverage, real claim results, handouts and a quiz. Added sleep facts and CoolTech pillows to 2.8, new 2.11 Four types of Sales Pro, and A.4 Warehouse checklist."
+    },
+    {
+      "version": "Draft v2",
+      "date": "December 2026",
+      "changes": "Rebuilt as separate chapter files with a build script. Added 100+ screenshots and photos from the source guides (Legacy invoice, England custom orders, POS scheduling, customer pickups, office and warehouse standards, approved forms). Added Appendix A (receiving, labels and storage, safe handling), planned sections 4.6 and 4.7, page numbers in the contents, and this revision log."
+    },
+    {
+      "version": "Draft v1",
+      "date": "December 2026",
+      "changes": "First draft: Parts 1–5 combining the Selling Machine with Full Service operations."
+    }
+  ],
+  "pdf": "Full-Service-RSA-Training-Book.pdf",
+  "author": "Meddy Baraei"
+}
