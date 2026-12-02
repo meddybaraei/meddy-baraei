@@ -247,3 +247,7 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 - Trend: generic holiday/gratitude posts are the weakest everywhere. Practical "fix/check this" tips and the founder angle win.
 - Changes applied: founder transformer Short scheduled (YT Dec 1 4:30 PM, TikTok Dec 1 6 PM, FB+LinkedIn Dec 2 noon); Cyber Monday FB posts (Nov 30, Dec 3) cut to 2-line captions with a question, link and phone moved to the first comment; no more pure holiday/gratitude posts. Next week: one founder-style Short plus tip #6 (Ring doorbell without drilling).
 - Smart Home Fixes #6 "Package Drop Plan" (from the motion-graphics session, commit d467ac4, AI-labeled): YouTube Thu Dec 3 7:05 PM, FB Reel Fri Dec 4 noon, TikTok Fri Dec 4 6 PM. #7 (holiday vacation mode) is planned for Dec 10.
+
+## Dec 2 AI-search check: Short ideas (service + city)
+- **Reston small-business cameras**: "Your Shop's Camera Sees the Thief's Hat, Not His Face" — 3 angles every small shop needs (door at face height, register, back door). Title includes "Reston, VA". Goes with the GBP post Dec 5.
+- **Loudoun County EV charger**: "Bought the EV? Check This Box Before the Charger" — panel capacity, 240V dedicated circuit, permit. Title includes "Loudoun County". Goes with the GBP post Dec 8. Target week of Dec 7.

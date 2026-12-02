@@ -31,3 +31,4 @@ They pull from Google Business Profile and Maps (Gemini), Bing Places (ChatGPT s
 | Date | Sterling Ring/cameras | Ashburn Nest/locks | Notes |
 |---|---|---|---|
 | 2026-11-04 | #1 | not listed | baseline |
+| 2026-12-02 | #2 (behind Argos AV Solutions) | #1 | 6-question check (Gemini + Google Search). Reston small-business cameras: not listed (Surveillance Secure, Potterfield IT, IMS, Fidus, TITAN). Leesburg mesh Wi-Fi: not listed (Potterfield IT, Nova ITS, Argos AV, Nuvetra, TITAN, INI AV). Loudoun EV charger: not listed (Auto Charge Pros, Effortless Electric, Total Electric Solution, PRO Electric plus HVAC, AJ Long Electric, Daniel Electric). Fairfax smart home: not listed (Sight & Sound, IMS, Potterfield IT, DotSight, AJ Long). Targets this month: Reston business cameras + Loudoun EV charger (GBP posts Dec 5 and Dec 8, Short ideas in CONTENT_PLAN). |
