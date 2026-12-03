@@ -251,3 +251,17 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 ## Dec 2 AI-search check: Short ideas (service + city)
 - **Reston small-business cameras**: "Your Shop's Camera Sees the Thief's Hat, Not His Face" — 3 angles every small shop needs (door at face height, register, back door). Title includes "Reston, VA". Goes with the GBP post Dec 5.
 - **Loudoun County EV charger**: "Bought the EV? Check This Box Before the Charger" — panel capacity, 240V dedicated circuit, permit. Title includes "Loudoun County". Goes with the GBP post Dec 8. Target week of Dec 7.
+
+## Dec 3: Real-jobs Short from the Dec 2 Aldie + Arlington installs
+- Photos: 14 product-only crops from Meddy's Drive, each re-checked. Saved as `video/weekly/photos/dec2_*.jpg` with EXIF/GPS removed. Extra fixes:
+  - `spotlight_soffit`: window corner cropped out.
+  - `box_keypad`: paper and arm at the left edge cropped out.
+  - `chime_wired`: handwritten sticker blurred.
+- The Drive file "18-retrofit-kit-wired" is the doorbell chime, not the alarm panel. The Short labels it "chime wiring".
+- Short (42 s, real photos, no AI): `video/social/reels/2026-12-04_two-ring-jobs-aldie-arlington.mp4`.
+- Scheduled in Metricool:
+  - YouTube: Fri Dec 5, 4:30 PM (452667639).
+  - Facebook Reel: Sat Dec 6, noon (452667814).
+  - LinkedIn: Sat Dec 6, 12:05 PM (452667965).
+  - TikTok: Sat Dec 6, 6 PM (452668160).
+  - Google Business Profile post with the retrofit-kit box photo: Sun Dec 7, 10 AM (452668312).
