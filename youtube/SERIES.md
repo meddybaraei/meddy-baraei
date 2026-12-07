@@ -11,4 +11,5 @@ so every run also picks next week's topic and records it here.
 | 4 | Nov 16, 2026 | Leak sensors before the first freeze: "The 3-Spot Leak Check" + automatic water shut-off add-on | specs/leak-sensors-first-freeze.json |
 | 5 | Nov 23, 2026 | Thanksgiving guest Wi-Fi: "The Guest Network Rule" + whole-home Wi-Fi add-on | specs/thanksgiving-guest-wifi.json |
 | 6 | Nov 30, 2026 | Stopping porch pirates: "The Package Drop Plan" + smart lock add-on | specs/porch-pirates-package-plan.json |
-| 7 | Dec 7, 2026 | Holiday vacation mode (#6's follow ask names it) | (to build) |
+| 7 | Dec 7, 2026 | Holiday vacation mode: "The Lived-In Rule" + one-tap Vacation scene add-on | specs/holiday-vacation-mode.json |
+| 8 | Dec 14, 2026 | Holiday lights on a timer (#7's follow ask names it) | (to build) |

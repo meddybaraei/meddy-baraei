@@ -1,0 +1,155 @@
+{
+ "slug": "holiday-vacation-mode",
+ "title": "Leaving for the Holidays? Your Dark House Is Talking | Smart Home Fixes #7",
+ "beats": [
+  {
+   "text": "Leaving for the holidays? A dark house all week says you're gone."
+  },
+  {
+   "text": "Use the Lived-In Rule."
+  },
+  {
+   "text": "One: lights in away mode, so they change times each night."
+  },
+  {
+   "text": "Two: thermostat on away, so you're not heating an empty house."
+  },
+  {
+   "text": "Three: camera alerts on."
+  },
+  {
+   "text": "Upgrade: one Vacation scene sets all three in one tap."
+  },
+  {
+   "text": "What do you forget before a trip?"
+  },
+  {
+   "text": "We're a small local business aiming for 100 subscribers by December 31. Subscribe, it helps."
+  },
+  {
+   "text": "Follow for number 8: holiday lights on a timer. Free quote at novaprohome.com."
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 0,
+   "els": [
+    {
+     "t": "kicker",
+     "top": 170,
+     "html": "SMART HOME FIXES #7",
+     "at": 0
+    },
+    {
+     "t": "mid",
+     "top": 250,
+     "html": "<svg width=\"760\" height=\"560\" viewBox=\"0 0 760 560\" style=\"display:block;margin:0 auto\"><rect width=\"760\" height=\"560\" rx=\"36\" fill=\"#070b18\"/><circle cx=\"80\" cy=\"60\" r=\"3\" fill=\"#cfe3ff\"/><circle cx=\"160\" cy=\"110\" r=\"3\" fill=\"#cfe3ff\"/><circle cx=\"640\" cy=\"70\" r=\"3\" fill=\"#cfe3ff\"/><circle cx=\"700\" cy=\"140\" r=\"3\" fill=\"#cfe3ff\"/><circle cx=\"560\" cy=\"40\" r=\"3\" fill=\"#cfe3ff\"/><circle cx=\"250\" cy=\"50\" r=\"3\" fill=\"#cfe3ff\"/><path d=\"M170 250 L380 110 L590 250 Z\" fill=\"#1d2440\"/><rect x=\"200\" y=\"250\" width=\"360\" height=\"250\" fill=\"#151c33\"/><rect x=\"230\" y=\"290\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#0b1020\" stroke=\"#2a3358\" stroke-width=\"5\"/><rect x=\"440\" y=\"290\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#0b1020\" stroke=\"#2a3358\" stroke-width=\"5\"/><rect x=\"335\" y=\"380\" width=\"90\" height=\"120\" rx=\"6\" fill=\"#0b1020\" stroke=\"#2a3358\" stroke-width=\"5\"/><rect x=\"560\" y=\"40\" width=\"0\" height=\"0\"/><rect x=\"470\" y=\"430\" width=\"230\" height=\"90\" rx=\"16\" fill=\"#000\" stroke=\"#ff4d5e\" stroke-width=\"4\"/><text x=\"585\" y=\"468\" fill=\"#ff4d5e\" font-size=\"26\" font-family=\"JetBrains Mono\" font-weight=\"800\" text-anchor=\"middle\">DAY 4: DARK</text><text x=\"585\" y=\"502\" fill=\"#8d97b5\" font-size=\"22\" font-family=\"JetBrains Mono\" font-weight=\"700\" text-anchor=\"middle\">no one home</text></svg>",
+     "at": 0
+    },
+    {
+     "t": "chip",
+     "top": 880,
+     "html": "Dark all week = <span style='color:var(--red)'>\"we're gone\"</span>",
+     "at": 0,
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "els": [
+    {
+     "t": "big",
+     "top": 220,
+     "color": "amber",
+     "html": "The Lived-In<br>Rule",
+     "at": 1,
+     "pop": true
+    },
+    {
+     "t": "chip",
+     "top": 520,
+     "html": "1 · 💡 Lights in away mode",
+     "at": 2,
+     "d": 0.2
+    },
+    {
+     "t": "chip",
+     "top": 700,
+     "html": "Different times each night",
+     "at": 2,
+     "d": 1.6
+    },
+    {
+     "t": "chip",
+     "top": 880,
+     "html": "2 · 🌡 Thermostat on away",
+     "at": 3,
+     "d": 0.2
+    },
+    {
+     "t": "chip",
+     "top": 1060,
+     "html": "3 · 📷 Camera alerts on",
+     "at": 4,
+     "d": 0.1
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "to": 5,
+   "els": [
+    {
+     "t": "card",
+     "top": 330,
+     "color": "teal",
+     "n": "+",
+     "html": "Upgrade: one-tap Vacation scene",
+     "at": 5
+    },
+    {
+     "t": "mid",
+     "top": 640,
+     "html": "💡 + 🌡 + 📷<br><span style='color:var(--teal)'>all three, one tap</span>",
+     "at": 5,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "to": 8,
+   "els": [
+    {
+     "t": "big",
+     "top": 260,
+     "html": "What do you <span style='color:var(--amber)'>forget</span> before a trip?",
+     "at": 6,
+     "pop": true
+    },
+    {
+     "t": "chip",
+     "top": 680,
+     "html": "Goal: <b>100 subscribers</b> by Dec 31",
+     "at": 7
+    },
+    {
+     "t": "mid",
+     "top": 880,
+     "html": "Follow for <b style='color:var(--teal)'>#8: holiday lights<br>on a timer</b>",
+     "at": 8
+    },
+    {
+     "t": "mid",
+     "top": 1110,
+     "html": "Free quote at<br><b style='color:var(--teal)'>novaprohome.com</b>",
+     "at": 8,
+     "d": 2.2
+    }
+   ]
+  }
+ ]
+}
