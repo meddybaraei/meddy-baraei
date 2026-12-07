@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GBS Capture Training</title>
+<meta name="claude:search" content="A simple one-page manager training on capturing more furniture protection (GBS / Live Life Protection) on the sales floor. It lists six steps, gives a manager role-play script for when a guest wants protection removed, adds an after-sale follow-up with call and text scripts for customers whose furniture has not been delivered yet, and ends with a tick-off checklist. Clean red-and-white layout like a store training handout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE simple store training handout, direct and plain
+   IDEA a one-page laminated huddle sheet a manager reads with the team
+   PICTURE the numbered steps themselves, large, with the role-play script as a speech card
+   COLOUR white ground, near-black ink, one store red
+   TYPE Archivo 800 headings + Inter text
+   LAYOUT one calm column; steps left and script right on a laptop, stacked on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141112);--ink:light-dark(#17181a,#f3efec);--mute:light-dark(#5b5d62,#b4aeaa);--red:light-dark(#c8102e,#ff5a6e);--redbg:light-dark(#c8102e,#8f1024);--stone:light-dark(#f4f1ee,#211c1d);--line:light-dark(#e2ddd8,#3a3233);--card:light-dark(#ffffff,#1b1718)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,34px);font-weight:800}
+p{margin:0 0 12px;max-width:66ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.top{background:var(--redbg);color:#fff}
+.top p{color:#ffe9ec;font-size:18px;margin:0}
+.alt{background:var(--stone)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:k}
+ol.steps li{counter-increment:k;position:relative;padding:14px 0 14px 60px;border-bottom:1px solid var(--line)}
+ol.steps li:last-child{border-bottom:0}
+ol.steps li::before{content:counter(k);position:absolute;left:0;top:12px;width:42px;height:42px;border-radius:50%;background:var(--redbg);color:#fff;font:800 20px/42px Archivo,sans-serif;text-align:center}
+ol.steps b{display:block}
+.script{background:var(--card);border:2px solid var(--red);border-radius:16px;padding:22px 24px}
+.script p{font-size:18px}
+.script em{font-style:normal;font-weight:600;color:var(--red)}
+.who{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:10px}
+.tips{margin:16px 0 0;padding-left:20px}
+.tips li{margin-bottom:6px}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{width:22px;height:22px;margin-top:3px;accent-color:var(--red);flex:none}
+.check input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+  <div class="wrap">
+    <h1>Capturing more GBS: Live Life Protection</h1>
+    <p>How do we capture more GBS? As managers, we make it important. Put these steps in place on your floor so we capture as much protection as possible.</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>The 6 steps</h2>
+      <ol class="steps">
+        <li><b>Meet with your office staff.</b>They are no longer allowed to remove GBS from a ticket. Removal is done on the floor only, by the GM, SM or SC/SL.</li>
+        <li><b>Tell every RSA they must MI.</b>A manager must be brought in before protection can be removed.</li>
+        <li><b>Role-play the manager turnover.</b>GM, SM and SC/SL practise it. It is done at the kiosk with the customer there. Audit the invoice so you can see what is being sold, then pitch LLP again.</li>
+        <li><b>A second voice gets a chance to close.</b>The manager gives the customer a fresh reason to keep the LLP.</li>
+        <li><b>RSAs stop taking the first no.</b>They start pitching protection more, and you get to coach them on it.</li>
+        <li><b>Review protection pay every week.</b>In each weekly coaching session, show the RSA what they were paid on protection and what they could have been paid if they sold more.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>The manager script</h2>
+      <div class="script">
+        <div class="who">At the kiosk, after the RSA brings you in and you audit the invoice</div>
+        <p>"Hello, <em>Mr./Ms. Customer</em>. I see you are getting the power sofa and loveseat in the cream colour, is that correct?"</p>
+        <p>"Okay, great. And you don't want the Live Life Protection? I'm sure <em>RSA's name</em> went over it with you, but I did want you to know that if you change your mind, you have up until you take possession of the furniture to add it."</p>
+        <p style="margin:0">"We do recommend it because..." <em>then give your LLP pitch to keep it on the sale.</em></p>
+      </div>
+      <ul class="tips">
+        <li>Name the actual items on the invoice.</li>
+        <li>Stay friendly. You are a second voice, not pressure.</li>
+        <li>Afterwards, coach the RSA on what worked.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="followup">
+  <div class="wrap">
+    <h2>After-sale follow-up: no protection, not yet delivered</h2>
+    <p>A no at the kiosk is not the final answer. The customer can add protection up until they take possession of the furniture, so every open order without protection gets a follow-up before delivery.</p>
+  </div>
+  <div class="wrap two" style="margin-top:8px">
+    <div>
+      <ol class="steps">
+        <li><b>Pull the list every day.</b>Run a list of open orders with no protection that have not been delivered yet.</li>
+        <li><b>The selling RSA owns the call.</b>They know the customer and the items. If the RSA is off or can't reach the customer, the manager makes the call.</li>
+        <li><b>First call 2 to 3 days after the sale.</b>Thank them, confirm the items, and offer protection again.</li>
+        <li><b>Last chance before delivery.</b>Offer it again on the delivery confirmation call, before the furniture leaves the warehouse.</li>
+        <li><b>Log every attempt.</b>Write down the date, who called, and the result: added, declined, or no answer.</li>
+        <li><b>Review it in weekly coaching.</b>Count follow-ups made and plans saved by each RSA, with the protection pay they earned from them.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="script">
+        <div class="who">Phone call</div>
+        <p>"Hi <em>Mr./Ms. Customer</em>, this is <em>your name</em> from <em>store name</em>. I wanted to thank you again for your <em>items</em>. Everything is on track for delivery on <em>date</em>."</p>
+        <p>"I also wanted to remind you that you can still add Live Life Protection up until your furniture is delivered. It covers accidents like spills and stains, so you can enjoy your new furniture without worrying about it."</p>
+        <p style="margin:0">"Would you like me to add it to your order today?"</p>
+      </div>
+      <div class="script" style="margin-top:14px">
+        <div class="who">Text message, only if the customer agreed to receive texts</div>
+        <p style="margin:0">"Hi <em>name</em>, it's <em>your name</em> from <em>store name</em>. Thanks again for your purchase! Just a reminder: you can still add Live Life Protection before your delivery on <em>date</em>. Reply or call me at <em>store phone</em> and I'll add it for you."</p>
+      </div>
+      <ul class="tips">
+        <li>If they say yes, add it to the ticket before delivery.</li>
+        <li>If they say no, thank them and log it. Don't keep calling.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="checklist">
+  <div class="wrap two">
+    <div>
+      <h2>Floor checklist</h2>
+      <p>Tick each item once it is in place in your store. Ticks are saved in this browser only.</p>
+      <p class="small">Source: Live Life Protection / GBS manager playbook.</p>
+    </div>
+    <div class="check" id="chk"></div>
+  </div>
+</section>
+
+<script>
+{
+const items=['Met with office staff: they no longer remove GBS from tickets','Every RSA knows they must MI before protection is removed','GM, SM and SC/SL have role-played the kiosk turnover','Managers audit the invoice and re-pitch LLP at every turnover','Weekly coaching includes protection pay: earned vs. could have earned','Undelivered orders without protection are called before delivery, and each attempt is logged'];
+const box=document.getElementById('chk');
+let saved={};try{saved=JSON.parse(localStorage.getItem('gbs-check')||'{}')}catch(e){}
+box.innerHTML=items.map((t,i)=>`<label for="k${i}"><input type="checkbox" id="k${i}" ${saved[i]?'checked':''}><span>${t}</span></label>`).join('');
+box.addEventListener('change',e=>{const m=e.target.id.match(/^k(\d+)$/);if(!m)return;saved[m[1]]=e.target.checked;try{localStorage.setItem('gbs-check',JSON.stringify(saved))}catch(err){}});
+}
+</script>
+</body>
+</html>
