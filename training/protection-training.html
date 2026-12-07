@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GBS Capture Training</title>
-<meta name="claude:search" content="A simple one-page manager training on capturing more furniture protection (GBS / Live Life Protection) on the sales floor. It lists six steps, gives a manager role-play script for when a guest wants protection removed, and ends with a tick-off checklist. Clean red-and-white layout like a store training handout.">
+<meta name="claude:search" content="A simple one-page manager training on capturing more furniture protection (GBS / Live Life Protection) on the sales floor. It lists six steps, gives a manager role-play script for when a guest wants protection removed, adds an after-sale follow-up with call and text scripts for customers whose furniture has not been delivered yet, and ends with a tick-off checklist. Clean red-and-white layout like a store training handout.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -86,7 +86,42 @@ ol.steps b{display:block}
   </div>
 </section>
 
-<section class="band alt">
+<section class="band alt" id="followup">
+  <div class="wrap">
+    <h2>After-sale follow-up: no protection, not yet delivered</h2>
+    <p>A no at the kiosk is not the final answer. The customer can add protection up until they take possession of the furniture, so every open order without protection gets a follow-up before delivery.</p>
+  </div>
+  <div class="wrap two" style="margin-top:8px">
+    <div>
+      <ol class="steps">
+        <li><b>Pull the list every day.</b>Run a list of open orders with no protection that have not been delivered yet.</li>
+        <li><b>The selling RSA owns the call.</b>They know the customer and the items. If the RSA is off or can't reach the customer, the manager makes the call.</li>
+        <li><b>First call 2 to 3 days after the sale.</b>Thank them, confirm the items, and offer protection again.</li>
+        <li><b>Last chance before delivery.</b>Offer it again on the delivery confirmation call, before the furniture leaves the warehouse.</li>
+        <li><b>Log every attempt.</b>Write down the date, who called, and the result: added, declined, or no answer.</li>
+        <li><b>Review it in weekly coaching.</b>Count follow-ups made and plans saved by each RSA, with the protection pay they earned from them.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="script">
+        <div class="who">Phone call</div>
+        <p>"Hi <em>Mr./Ms. Customer</em>, this is <em>your name</em> from <em>store name</em>. I wanted to thank you again for your <em>items</em>. Everything is on track for delivery on <em>date</em>."</p>
+        <p>"I also wanted to remind you that you can still add Live Life Protection up until your furniture is delivered. It covers accidents like spills and stains, so you can enjoy your new furniture without worrying about it."</p>
+        <p style="margin:0">"Would you like me to add it to your order today?"</p>
+      </div>
+      <div class="script" style="margin-top:14px">
+        <div class="who">Text message, only if the customer agreed to receive texts</div>
+        <p style="margin:0">"Hi <em>name</em>, it's <em>your name</em> from <em>store name</em>. Thanks again for your purchase! Just a reminder: you can still add Live Life Protection before your delivery on <em>date</em>. Reply or call me at <em>store phone</em> and I'll add it for you."</p>
+      </div>
+      <ul class="tips">
+        <li>If they say yes, add it to the ticket before delivery.</li>
+        <li>If they say no, thank them and log it. Don't keep calling.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="checklist">
   <div class="wrap two">
     <div>
       <h2>Floor checklist</h2>
@@ -99,7 +134,7 @@ ol.steps b{display:block}
 
 <script>
 {
-const items=['Met with office staff: they no longer remove GBS from tickets','Every RSA knows they must MI before protection is removed','GM, SM and SC/SL have role-played the kiosk turnover','Managers audit the invoice and re-pitch LLP at every turnover','Weekly coaching includes protection pay: earned vs. could have earned'];
+const items=['Met with office staff: they no longer remove GBS from tickets','Every RSA knows they must MI before protection is removed','GM, SM and SC/SL have role-played the kiosk turnover','Managers audit the invoice and re-pitch LLP at every turnover','Weekly coaching includes protection pay: earned vs. could have earned','Undelivered orders without protection are called before delivery, and each attempt is logged'];
 const box=document.getElementById('chk');
 let saved={};try{saved=JSON.parse(localStorage.getItem('gbs-check')||'{}')}catch(e){}
 box.innerHTML=items.map((t,i)=>`<label for="k${i}"><input type="checkbox" id="k${i}" ${saved[i]?'checked':''}><span>${t}</span></label>`).join('');
