@@ -1,0 +1,11 @@
+{
+ "badge": "EV Charging",
+ "scenes": [
+  {"clip": "video/broll/veo_ev_garage.mp4", "crop": [0,0,1,1], "ai": true, "kicker": "Loudoun County EV owners", "title": "Bought the EV? Check this box before the charger", "dur": 4.6},
+  {"art": "list", "title": "Before a Level 2 charger", "items": ["Panel capacity (is there room?)", "Dedicated 240V circuit", "Permit + inspection"], "dur": 5.0},
+  {"clip": "video/broll/veo_ev_garage.mp4", "crop": [0,0,1,1], "ai": true, "title": "", "body": "We check your panel first, so there are no surprises after the car is in the driveway.", "dur": 4.2}
+ ],
+ "end": ["Free EV charger quote", "novaprohome.com/contact"],
+ "subscribe": "",
+ "music": "calm"
+}
