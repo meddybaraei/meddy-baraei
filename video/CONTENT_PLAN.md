@@ -290,3 +290,4 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
   - YouTube: Thu Dec 10, 7:05 PM (457774719).
   - TikTok: Thu Dec 10, 8 PM (457774778).
   - Facebook Reel: Fri Dec 11, 7 PM (457774831).
+- Smart Home Fixes #8 "holiday lights on a timer": approved by Meddy Dec 7 and requested from the motion-graphics session. Planned slots: YouTube Thu Dec 17 7:05 PM, TikTok Thu Dec 17 8 PM, FB Reel Fri Dec 18 7 PM.
