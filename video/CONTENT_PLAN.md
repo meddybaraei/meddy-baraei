@@ -286,3 +286,7 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
   3. Every YouTube Short title now ends with "#shorts" and names the city or county.
   4. Keep 1 real-job Short per week whenever Meddy shares job photos. It is the best lead-quality format.
 - Next week: Smart Home Fixes #7 (holiday vacation mode, from the motion-graphics session, around Dec 10). Ask Meddy for the next job photos.
+- Smart Home Fixes #7 "The Lived-In Rule" (from the motion-graphics session, commit 3617a31, AI-labeled):
+  - YouTube: Thu Dec 10, 7:05 PM (457774719).
+  - TikTok: Thu Dec 10, 8 PM (457774778).
+  - Facebook Reel: Fri Dec 11, 7 PM (457774831).
