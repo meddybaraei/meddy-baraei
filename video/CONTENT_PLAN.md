@@ -265,3 +265,24 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
   - LinkedIn: Sat Dec 6, 12:05 PM (452667965).
   - TikTok: Sat Dec 6, 6 PM (452668160).
   - Google Business Profile post with the retrofit-kit box photo: Sun Dec 7, 10 AM (452668312).
+
+## Weekly review: Nov 30–Dec 6 (vs Nov 23–29)
+- YouTube Shorts views (posted that week): 235 vs 262.
+  - Transformer Short 139. Real-jobs Aldie/Arlington 81 in 2 days. Smart Home Fixes #6 only 15 (title had no #shorts and ran long). Subs 8 (flat).
+- Facebook reach (feed + reels): 49 vs 572. This is the big drop.
+  - Only 5 FB posts this week vs 8 last week.
+  - Best this week was 21 (transformer reel); last week's best was 206.
+  - Cyber Monday feed posts: 4 and 2. Package Drop reel: 7. Real-jobs reel: 15 in 1 day. Followers 11 (flat).
+- TikTok views: 290 vs 265.
+  - "Still time" 10% off 113, Package Drop 55, transformer 53, Cyber Monday 40, real jobs 29 in 1 day. Followers 6 (down 1).
+- LinkedIn: transformer post 18 impressions; real-jobs post not reported yet. Followers 13 (flat).
+- Leads in comments: none seen. FB comment counts (1 each) match our own first comments.
+- Trend: real jobs and practical "check this" tips beat promos on YouTube. TikTok rewards the offer post. Facebook reach fell with fewer posts and noon reels.
+- Changes applied:
+  1. Filled the empty week of Dec 7–13 with the two AI-search target Shorts:
+     - Reston shop cameras, using real small-business install photos, no AI: YouTube Tue Dec 8 4:30 PM; LinkedIn Wed Dec 9 12:05 PM; TikTok Wed Dec 9 6 PM; FB Reel Wed Dec 9 7 PM.
+     - Loudoun EV charger (AI b-roll, labeled): YouTube Fri Dec 11 4:30 PM; TikTok Fri Dec 11 6 PM; FB Reel Sat Dec 12 7 PM.
+  2. FB test: reels at 7 PM instead of noon. Compare next week.
+  3. Every YouTube Short title now ends with "#shorts" and names the city or county.
+  4. Keep 1 real-job Short per week whenever Meddy shares job photos. It is the best lead-quality format.
+- Next week: Smart Home Fixes #7 (holiday vacation mode, from the motion-graphics session, around Dec 10). Ask Meddy for the next job photos.
