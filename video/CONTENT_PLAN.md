@@ -291,3 +291,26 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
   - TikTok: Thu Dec 10, 8 PM (457774778).
   - Facebook Reel: Fri Dec 11, 7 PM (457774831).
 - Smart Home Fixes #8 "holiday lights on a timer": approved by Meddy Dec 7 and requested from the motion-graphics session. Planned slots: YouTube Thu Dec 17 7:05 PM, TikTok Thu Dec 17 8 PM, FB Reel Fri Dec 18 7 PM.
+
+## Dec 8: Holiday offers carried over from the website (Meddy's request)
+- Offers:
+  - "Home for the Holidays": 10% off installation labor, now through Dec 24.
+  - "Got a Ring for Christmas?": 10% off installing gifted devices, Dec 26 to Jan 10.
+  - Fine print on both: labor only, not valid on equipment. Nothing posts on Dec 25.
+- Graphics follow the site's festive look: red/evergreen with lights and snow, and icy blue with snow. Built by `video/tools/make_holiday_promo.py` into `video/social/holiday/`: 1080x1350 cards plus 8 s vertical Shorts. Real graphics, no AI.
+- New posts (Metricool):
+  - Home for the Holidays:
+    - FB post: Dec 8, noon.
+    - LinkedIn: Dec 8, 12:05 PM.
+    - TikTok: Dec 8, 8 PM.
+    - YouTube Short: Dec 9, 4:30 PM.
+    - GBP: Dec 10, 10 AM.
+    - FB last call: Dec 21, 7 PM.
+  - Got a Ring for Christmas (all Dec 26):
+    - GBP: 10 AM.
+    - FB: noon.
+    - LinkedIn: 12:05 PM.
+    - YouTube Short: 4:30 PM.
+    - TikTok: 6 PM.
+- Added a "🎄 10% off installation labor through Dec 24 (labor only)" line to all 11 posts already scheduled for Dec 8–12. It went in the FB first comment, the YouTube description (no phone), the TikTok caption, the LinkedIn text and the GBP text.
+- Smart Home Fixes #8 (Dec 17–18): mention the Home for the Holidays offer in its captions when it is scheduled.
