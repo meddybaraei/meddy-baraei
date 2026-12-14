@@ -1,0 +1,155 @@
+{
+ "slug": "holiday-lights-timer",
+ "title": "Stop Unplugging the Tree Every Night | Smart Home Fixes #8 #shorts",
+ "beats": [
+  {
+   "text": "Still crawling behind the tree to unplug the lights every night?"
+  },
+  {
+   "text": "The Plug-In Schedule Rule."
+  },
+  {
+   "text": "One: a smart plug, and outside, use one rated for outdoor use."
+  },
+  {
+   "text": "Two: on at sunset, off at bedtime. Set it once."
+  },
+  {
+   "text": "Three: check the plug's rating against your lights."
+  },
+  {
+   "text": "Upgrade: smart switches for your outdoor lights, on a schedule all year."
+  },
+  {
+   "text": "Indoor tree or outdoor lights?"
+  },
+  {
+   "text": "We're a small local business aiming for 100 subscribers by December 31. Subscribe, it helps."
+  },
+  {
+   "text": "Follow for number 9: winter thermostat schedules. Free quote at novaprohome.com."
+  }
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "to": 0,
+   "els": [
+    {
+     "t": "kicker",
+     "top": 170,
+     "html": "SMART HOME FIXES #8",
+     "at": 0
+    },
+    {
+     "t": "mid",
+     "top": 250,
+     "html": "<svg width=\"760\" height=\"560\" viewBox=\"0 0 760 560\" style=\"display:block;margin:0 auto\"><rect width=\"760\" height=\"560\" rx=\"36\" fill=\"#0d1224\"/><path d=\"M255 110 L380 470 L130 470 Z\" fill=\"#1f6f4a\"/><circle cx=\"250\" cy=\"200\" r=\"9\" fill=\"#ffd166\"/><circle cx=\"300\" cy=\"250\" r=\"9\" fill=\"#ff4d5e\"/><circle cx=\"210\" cy=\"280\" r=\"9\" fill=\"#2dd4bf\"/><circle cx=\"280\" cy=\"320\" r=\"9\" fill=\"#ffd166\"/><circle cx=\"230\" cy=\"370\" r=\"9\" fill=\"#a78bfa\"/><circle cx=\"320\" cy=\"390\" r=\"9\" fill=\"#ff4d5e\"/><circle cx=\"190\" cy=\"420\" r=\"9\" fill=\"#ffd166\"/><circle cx=\"270\" cy=\"440\" r=\"9\" fill=\"#2dd4bf\"/><rect x=\"235\" y=\"470\" width=\"40\" height=\"40\" fill=\"#6b4a2b\"/><path d=\"M275 500 C 380 520, 450 520, 520 470\" stroke=\"#8d97b5\" stroke-width=\"6\" fill=\"none\"/><rect x=\"500\" y=\"400\" width=\"70\" height=\"100\" rx=\"10\" fill=\"#e9edf7\"/><rect x=\"518\" y=\"425\" width=\"8\" height=\"20\" rx=\"2\" fill=\"#0b1020\"/><rect x=\"544\" y=\"425\" width=\"8\" height=\"20\" rx=\"2\" fill=\"#0b1020\"/><path d=\"M500 395 q30 -50 70 -20\" stroke=\"#f3d2b3\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"470\" y=\"60\" width=\"230\" height=\"80\" rx=\"16\" fill=\"#000\" stroke=\"#8d97b5\" stroke-width=\"4\"/><text x=\"585\" y=\"114\" fill=\"#f3f5fb\" font-size=\"44\" font-family=\"JetBrains Mono\" font-weight=\"800\" text-anchor=\"middle\">11:48 PM</text></svg>",
+     "at": 0
+    },
+    {
+     "t": "chip",
+     "top": 880,
+     "html": "Every. Single. <span style='color:var(--red)'>Night.</span>",
+     "at": 0,
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "els": [
+    {
+     "t": "big",
+     "top": 220,
+     "color": "amber",
+     "html": "The Plug-In<br>Schedule Rule",
+     "at": 1,
+     "pop": true
+    },
+    {
+     "t": "chip",
+     "top": 520,
+     "html": "1 · 🔌 Smart plug",
+     "at": 2,
+     "d": 0.2
+    },
+    {
+     "t": "chip",
+     "top": 700,
+     "html": "Outside? Outdoor-rated",
+     "at": 2,
+     "d": 1.4
+    },
+    {
+     "t": "chip",
+     "top": 880,
+     "html": "2 · 🌅 Sunset → 🛏 bedtime",
+     "at": 3,
+     "d": 0.2
+    },
+    {
+     "t": "chip",
+     "top": 1060,
+     "html": "3 · Check the plug's rating",
+     "at": 4,
+     "d": 0.1
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "to": 5,
+   "els": [
+    {
+     "t": "card",
+     "top": 330,
+     "color": "teal",
+     "n": "+",
+     "html": "Upgrade: smart switches for outdoor lights",
+     "at": 5
+    },
+    {
+     "t": "mid",
+     "top": 660,
+     "html": "On a schedule<br><span style='color:var(--teal)'>all year</span>",
+     "at": 5,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "to": 8,
+   "els": [
+    {
+     "t": "big",
+     "top": 260,
+     "html": "Indoor tree or <span style='color:var(--amber)'>outdoor lights?</span>",
+     "at": 6,
+     "pop": true
+    },
+    {
+     "t": "chip",
+     "top": 680,
+     "html": "Goal: <b>100 subscribers</b> by Dec 31",
+     "at": 7
+    },
+    {
+     "t": "mid",
+     "top": 880,
+     "html": "Follow for <b style='color:var(--teal)'>#9: winter<br>thermostat schedules</b>",
+     "at": 8
+    },
+    {
+     "t": "mid",
+     "top": 1110,
+     "html": "Free quote at<br><b style='color:var(--teal)'>novaprohome.com</b>",
+     "at": 8,
+     "d": 2.2
+    }
+   ]
+  }
+ ]
+}
