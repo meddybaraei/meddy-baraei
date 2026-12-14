@@ -314,3 +314,25 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
     - TikTok: 6 PM.
 - Added a "🎄 10% off installation labor through Dec 24 (labor only)" line to all 11 posts already scheduled for Dec 8–12. It went in the FB first comment, the YouTube description (no phone), the TikTok caption, the LinkedIn text and the GBP text.
 - Smart Home Fixes #8 (Dec 17–18): mention the Home for the Holidays offer in its captions when it is scheduled.
+
+## Weekly review: Dec 7–13 (vs Nov 30–Dec 6)
+
+**Numbers**
+- YouTube Shorts views: 187 vs 235. Reston shop cameras 150, Home for the Holidays offer 33, Smart Home Fixes #7 4 (only 2 days live).
+- Facebook: Reels 46 (Fixes #7 at 7 PM: 32, Reston at 7 PM: 14), feed posts 11 (doorbell job 7, offer 4). Total 57 vs 49.
+- TikTok views: 313 vs 290. Reston 95, Fixes #7 88, doorbell job photos 87, offer 43.
+- LinkedIn: Metricool returned no impression numbers this week.
+- Followers: YouTube 8 (flat), Facebook 12 (+1), TikTok 7 (+1), LinkedIn 17 (+2 since Dec 6).
+- Leads: none seen. Facebook offer post (Dec 8) had 1 comment; Meddy to check it in the Page inbox.
+
+**What we learned**
+- A specific problem in the title ("camera sees the hat, not the face") beat a plain offer 4-to-1 on YouTube and 2-to-1 on TikTok. Offers ride inside problem videos; they don't lead.
+- 7 PM Facebook Reels: 32 and 14, against last week's best of 21. Keep 7 PM.
+- Real-job photo posts hold their own on TikTok (87 views), so keep them going.
+
+**Fixes applied (Dec 14)**
+1. The EV charger Short never published on Dec 11–12: the posts were saved as drafts. Rescheduled live for Tue Dec 15: YouTube 4:30 PM, TikTok 6 PM, Facebook Reel 7 PM.
+2. Added the holiday offer line to the job-photo posts for Dec 14, 16, 19, 21 and 23 (Facebook/LinkedIn/TikTok and GBP). Dec 21 says "Last days"; Dec 23 says "Ends tomorrow".
+3. Moved the Dec 26 garage-opener post to Dec 28 so Dec 26 belongs to "Got a Ring for Christmas".
+4. Smart Home Fixes #8 (Dec 17/18) should use a problem-first title, not a sale title.
+5. New check: every weekly review now looks for posts stuck as Draft or Pending after their publish time.
