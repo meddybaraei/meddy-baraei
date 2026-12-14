@@ -1,0 +1,55 @@
+{
+ "title": "AI Money Moves #6",
+ "voice": "Charon",
+ "style": "",
+ "segments": [
+  {
+   "kicker": "AI Money Moves #6",
+   "title": "A 3-star review with no reply costs you customers",
+   "bullets": [
+    "New customers read your replies",
+    "Silence looks like you don't care",
+    "A good reply can win them back"
+   ],
+   "accent": [
+    255,
+    90,
+    120
+   ],
+   "say": "A three-star review with no reply quietly costs you customers, because new buyers read how you answer."
+  },
+  {
+   "kicker": "Let AI draft it",
+   "title": "A calm reply in 10 seconds",
+   "bullets": [
+    "Thank them by name",
+    "Own the problem",
+    "Offer one clear fix"
+   ],
+   "accent": [
+    0,
+    200,
+    170
+   ],
+   "chat": {
+    "user": "Write a short, calm reply to this 3-star review: [paste review]. Thank them, own the problem, offer [one fix], no excuses. Under 60 words.",
+    "ai": "(Example) Thanks for the honest feedback, Sam. You're right, delivery took too long..."
+   },
+   "say": "Paste the review into this prompt. AI drafts a calm reply that thanks them, owns the problem and offers one clear fix. You check it and post it."
+  },
+  {
+   "kicker": "Run It With AI",
+   "title": "Results vary. Replying is free",
+   "bullets": [
+    "Prompt is in the description",
+    "Help us reach 100 subscribers"
+   ],
+   "accent": [
+    0,
+    175,
+    255
+   ],
+   "say": "Results vary, and you still have to fix the real problem. The prompt is in the description. Subscribe for the next AI Money Move."
+  }
+ ]
+}

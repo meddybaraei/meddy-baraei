@@ -1,0 +1,50 @@
+{
+ "badge": "From the founder",
+ "shop_qr": false,
+ "scenes": [
+  {
+   "photo": "video/weekly/photos/greatfalls_old_front.jpg",
+   "kicker": "From the installer",
+   "title": "The first thing I check on every doorbell job",
+   "body": "It's not the doorbell. It's the box that powers it.",
+   "dur": 3.8
+  },
+  {
+   "photo": "video/weekly/photos/job2_chime.jpg",
+   "kicker": "The hidden part",
+   "title": "The power behind it",
+   "body": "A small transformer turns house power into low voltage. It runs through the chime to the doorbell.",
+   "dur": 4.4
+  },
+  {
+   "art": "list",
+   "kicker": "Too weak? You'll see this",
+   "title": "Signs of a weak transformer",
+   "items": [
+    "Doorbell keeps going offline",
+    "Battery won't stay charged",
+    "Chime buzzes or doesn't ring",
+    "Video lags or reboots"
+   ],
+   "dur": 4.8
+  },
+  {
+   "photo": "video/weekly/photos/greatfalls_tools.jpg",
+   "kicker": "What I do",
+   "title": "Check the numbers before I mount anything",
+   "body": "Each doorbell lists the voltage and VA it needs. Higher-end Ring models need 16 to 24 V.",
+   "dur": 4.6
+  },
+  {
+   "photo": "video/weekly/photos/greatfalls_new_done.jpg",
+   "kicker": "The result",
+   "title": "A doorbell that stays online",
+   "body": "Power off at the breaker before touching any wiring.",
+   "dur": 3.6
+  }
+ ],
+ "end": [
+  "Doorbell dropping? We can help",
+  "novaprohome.com"
+ ]
+}

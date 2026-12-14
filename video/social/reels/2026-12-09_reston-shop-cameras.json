@@ -1,0 +1,12 @@
+{
+ "badge": "Business Security",
+ "scenes": [
+  {"photo": "video/weekly/photos/perfume_cam_corner.jpg", "focus": [0.5, 0.3], "kicker": "Small business owners · Reston, VA", "title": "Your camera sees the thief's hat, not his face", "body": "Most shop cameras are mounted too high.", "dur": 4.6},
+  {"art": "list", "title": "3 angles every shop needs", "items": ["Front door at face height", "Register / counter", "Back door + parking"], "dur": 4.6},
+  {"photo": "video/weekly/photos/perfume_cam_close.jpg", "focus": [0.5, 0.35], "kicker": "Real install", "title": "Aim for faces, not floors", "body": "Angle down to head height, not straight at the floor.", "dur": 4.0},
+  {"photo": "video/weekly/photos/perfume_cam_wifi.jpg", "focus": [0.5, 0.4], "kicker": "Don't skip this", "title": "Strong Wi-Fi where the camera lives", "body": "Weak signal = choppy video when you need it most.", "dur": 4.0}
+ ],
+ "end": ["Free business camera quote", "novaprohome.com/business"],
+ "subscribe": "",
+ "music": "calm"
+}

@@ -1,0 +1,18 @@
+{
+ "badge": "Real Jobs",
+ "scenes": [
+  {"photo": "video/weekly/photos/dec2_old_doorbell_before.jpg", "focus": [0.6, 0.5], "kicker": "Real jobs · Aldie & Arlington, VA", "title": "Two Ring installs in one day", "body": "Before: an old video doorbell.", "dur": 4.2},
+  {"photo": "video/weekly/photos/dec2_box_doorbell_pro.jpg", "kicker": "The upgrade", "title": "Ring Wired Doorbell Pro (3rd gen)", "body": "", "dur": 3.2},
+  {"photo": "video/weekly/photos/dec2_doorbell_pro_mount.jpg", "focus": [0.5, 0.55], "kicker": "Step 1", "title": "New mount, old wires checked", "body": "", "dur": 3.4},
+  {"photo": "video/weekly/photos/dec2_chime_wired.jpg", "kicker": "Step 2", "title": "Chime wiring done right", "body": "So the Pro gets steady power.", "dur": 3.6},
+  {"photo": "video/weekly/photos/dec2_doorbell_pro_wiring.jpg", "focus": [0.5, 0.5], "kicker": "Step 3", "title": "Connected and ready to mount", "body": "", "dur": 3.2},
+  {"photo": "video/weekly/photos/dec2_floodlight_mount.jpg", "focus": [0.5, 0.35], "kicker": "Outside", "title": "Floodlight Cam on a proper mounting block", "body": "", "dur": 3.6},
+  {"photo": "video/weekly/photos/dec2_spotlight_soffit.jpg", "kicker": "Outside", "title": "Spotlight Cams for the blind spots", "body": "", "dur": 3.4},
+  {"photo": "video/weekly/photos/dec2_box_retrofit_kit.jpg", "focus": [0.5, 0.3], "kicker": "Inside", "title": "Old alarm? Keep the sensors.", "body": "The Retrofit Kit connects the existing wired sensors to Ring Alarm.", "dur": 4.4},
+  {"photo": "video/weekly/photos/dec2_box_keypad.jpg", "kicker": "Inside", "title": "New keypad + base station", "body": "", "dur": 3.0},
+  {"photo": "video/weekly/photos/dec2_schlage_keypad_lock.jpg", "focus": [0.5, 0.05], "kicker": "Front door", "title": "Keypad smart lock", "body": "No more hiding a key.", "dur": 3.4}
+ ],
+ "end": ["Book your Ring install", "novaprohome.com"],
+ "subscribe": "",
+ "music": "calm"
+}
