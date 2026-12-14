@@ -54,3 +54,4 @@ Never: re-enhancing cached photos, AI images for tip posts (real photos score hi
 | 2026-12 | Dec 2 | Monthly AI-recommendation check: 6 gemini-3.5-flash calls with Google Search grounding (~8.7k tokens) | ~$0.10–0.25 (estimate; mostly grounding fees) |
 | 2026-12 | Dec 7 | Smart Home Fixes #7 (motion-graphics session): 1 gemini-3.8-flash-tts take (~35 s), ~70 gemini-3.5-flash transcription calls | < $0.10 (estimate) |
 | **2026-11** | | **Cap $10** | **≈ $4.70–5.00 so far (estimates).** |
+| 2026-12 | Dec 14 | Smart Home Fixes #8 (motion-graphics session): 1 gemini-3.8-flash-tts take (~37.5 s), ~80 gemini-3.5-flash transcription calls | < $0.10 (estimate) |

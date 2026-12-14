@@ -336,3 +336,10 @@ Old NuTone intercom speaker replaced with a Ring video doorbell on the brick, re
 3. Moved the Dec 26 garage-opener post to Dec 28 so Dec 26 belongs to "Got a Ring for Christmas".
 4. Smart Home Fixes #8 (Dec 17/18) should use a problem-first title, not a sale title.
 5. New check: every weekly review now looks for posts stuck as Draft or Pending after their publish time.
+
+### Smart Home Fixes #8: scheduled (Dec 14)
+- Video: commit 3ff6d03174c82b874ce812ecd7937d0101b8ef7c, youtube/shorts/holiday-lights-timer/holiday-lights-timer.mp4 (28.4 s, AI-labeled).
+- YouTube Thu Dec 17 7:05 PM (468009530): "Stop Unplugging the Tree Every Night | Smart Home Fixes #8 #shorts"
+- TikTok Thu Dec 17 8 PM (468010015).
+- Facebook Reel Fri Dec 18 7 PM (468011483); link and offer in the first comment.
+- All three carry the holiday 10% labor offer. No phone number on YouTube.
